@@ -1,7 +1,7 @@
 {
   "name": "earthmc-js",
   "version": "1.0.0",
-  "description": "NPM wrapper for the EarthMC API v4",
+  "description": "NPM wrapper library for the EarthMC API v4",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
